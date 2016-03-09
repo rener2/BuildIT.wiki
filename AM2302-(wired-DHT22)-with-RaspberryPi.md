@@ -1,0 +1,1 @@
+Follow this guide: http://www.rototron.info/dht22-tutorial-for-raspberry-pi/
