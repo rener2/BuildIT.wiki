@@ -2,14 +2,14 @@ An example of using Raspberry PI GPIO ```binary_sensor``` in home assistant.
 Additional reading: https://home-assistant.io/components/binary_sensor.rpi_gpio/
 To add sensor, you first need to add following to your code:
 
-`binary_sensor 1:                     #Random name  `  
-  `platform: rpi_gpio                 #Required, platform must be rpi_gpio!  `   
-  `name: PIR_LIVING_ROOM              #Random name  `  
-  `ports:                             #ports = GPIO pins on Raspberry  `   
-    `4: pir_living_room               #number_of_pin: random_name  `    
-  `pull_mode: "UP"                    #default, not required to add to code. Don't exactly understand it.  `  
-  `bouncetime: 50                     #default, not required to add to code. Don't exactly understand it.  `  
-  `invert_logic: false                #default, not required. If you want to invert the result, change to 'true'.  `  
+binary_sensor 1:                     #Random name    
+  platform: rpi_gpio                 #Required, platform must be rpi_gpio!     
+  name: PIR_LIVING_ROOM              #Random name    
+  ports:                             #ports = GPIO pins on Raspberry     
+    4: pir_living_room               #number_of_pin: random_name      
+  pull_mode: "UP"                    #default, not required to add to code. Don't exactly understand it.    
+  bouncetime: 50                     #default, not required to add to code. Don't exactly understand it.    
+  invert_logic: false                #default, not required. If you want to invert the result, change to 'true'.    
 
 Example use of Raspberry Binary sensor in code.  
   
