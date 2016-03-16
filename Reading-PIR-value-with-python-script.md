@@ -1,5 +1,9 @@
 Example code:  
-
+"""  
+Example code uses pin number 4.  
+returns: "1" if there is movement, "0" if there is no movement.  
+Note: PIR sensor goes to state "1" pretty fast, but takes 3-8 seconds to go back to "0".  
+"""  
  #!/usr/bin/python   
  #!/root   
  import time  
