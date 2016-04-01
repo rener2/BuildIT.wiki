@@ -1,3 +1,6 @@
+#Enabling i2c in raspberry:  
+https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c  
+
 https://www.youtube.com/watch?v=m5JwOWYmLK8
 
 No ADC, can't test yet.
