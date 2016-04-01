@@ -16,3 +16,6 @@ To test the software, run the command i2cdetect -y 0 or i2cdetect -y 1
 
 now if something is connected it should return some kind of a value in the matrix and 
 then u can see the address of the module (for example 0x50)
+
+Troubleshoot could not open file /dev/i2c-0:
+https://www.raspberrypi.org/forums/viewtopic.php?t=74763&p=535672
