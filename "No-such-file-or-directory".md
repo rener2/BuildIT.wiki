@@ -1,9 +1,9 @@
 When running home assistant sensor, like this one (code from the Configuration.yaml):  
 sensor 1:  
-  platform: command_sensor_custom  
-  scan_interval: 1  
-  name: "light_sensor"  
-  command: "/root/.homeassistant/light_sensor.py"  
+--platform: command_sensor_custom  
+--scan_interval: 1  
+--name: "light_sensor"  
+--command: "/root/.homeassistant/light_sensor.py"  
   
 You may encounter "No such file or directory" exception.  
 #Solution 1:  
