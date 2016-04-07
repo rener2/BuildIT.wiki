@@ -1,4 +1,4 @@
-'''Python  
+```python  
 An example of using Raspberry PI GPIO ```binary_sensor``` in home assistant.
 Additional reading: https://home-assistant.io/components/binary_sensor.rpi_gpio/
 To add sensor, you first need to add following to your code:
@@ -41,5 +41,5 @@ automation:                                             #https://home-assistant.
   action:  
     entity_id: switch.living_room_led  
     service: switch.turn_on  
-'''
+```
 
