@@ -1,5 +1,5 @@
 When running home assistant sensor, like this one (code from the Configuration.yaml):  
-```python  
+```YAML  
 sensor 1:  
   platform: command_sensor_custom  
   scan_interval: 1  
