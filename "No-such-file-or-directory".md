@@ -1,7 +1,7 @@
 When running home assistant sensor, like this one (code from the Configuration.yaml):  
 ```python  
 sensor 1:  
-⋅⋅⋅platform: command_sensor_custom  
+  platform: command_sensor_custom  
 ⋅⋅⋅scan_interval: 1  
 ⋅⋅⋅name: "light_sensor"  
 command: "/root/.homeassistant/light_sensor.py"  
