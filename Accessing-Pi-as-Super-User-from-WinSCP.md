@@ -4,4 +4,4 @@
 3)Click "Advanced..."  
 4)Click "SFTP" under "Environment"  
 5)Select "sudo su -c /bin/sftp-server  
-6)Click "OK" and login normally
+6)Click "OK" and login normally. You should now be able to use super user privileges.
