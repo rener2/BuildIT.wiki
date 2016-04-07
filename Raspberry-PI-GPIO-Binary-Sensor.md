@@ -1,8 +1,7 @@
-```python  
 An example of using Raspberry PI GPIO ```binary_sensor``` in home assistant.
 Additional reading: https://home-assistant.io/components/binary_sensor.rpi_gpio/
 To add sensor, you first need to add following to your code:
-
+```YAML  
 binary_sensor 1:                     #Random name    
   platform: rpi_gpio                 #Required, platform must be rpi_gpio!     
   name: PIR_LIVING_ROOM              #Random name    
