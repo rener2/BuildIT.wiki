@@ -3,4 +3,5 @@
 2)Under "user name", click the "Edit" button.  
 3)Click "Advanced..."  
 4)Click "SFTP" under "Environment"  
-5)Select "sudo su -c /bin/sftp-server
+5)Select "sudo su -c /bin/sftp-server  
+6)Click "OK" and login normally
