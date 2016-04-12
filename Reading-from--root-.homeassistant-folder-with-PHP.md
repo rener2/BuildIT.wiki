@@ -1,0 +1,1 @@
+http://unix.stackexchange.com/questions/71588/how-do-i-make-php-securely-load-files-from-the-server-root-home-folder-on-centos
