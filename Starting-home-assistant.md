@@ -1,0 +1,1 @@
+Put startup.sh (shell script into the root and make it execute on startup). Startup.sh fires up RFID sensor ("katse.py"), rewriteConfiguration.py that copies the other conifguration.yaml from the php page location and finally, it starts the home-assistant itself.
