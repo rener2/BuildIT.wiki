@@ -3,7 +3,7 @@ You have to change the hyperlink to the configuration page seperately on every h
   
 ### Welcome to the BuildIT project documentation!  
 
-This wiki contains guides and very useful links that were used to make this project realize this project.  
+This wiki contains guides and very useful links that were used to make this project a reality.  
 
 In addition, this wiki contains solutions for the most likely errors and problems that a developer faces when working with the project.   
   
