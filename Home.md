@@ -29,4 +29,4 @@ You can start off by learning about the [logic diagrams](https://github.com/rene
 
 ## Troubleshooting  
 ["No such file or directory"](https://github.com/rener2/BuildIT/wiki/%22No-such-file-or-directory%22)  
-[xampp call to undefined function mysql_connect() solution]https://github.com/rener2/BuildIT/wiki/xampp-call-to-undefined-function-mysql_connect()-solution)  
+[xampp call to undefined function mysql_connect() solution](https://github.com/rener2/BuildIT/wiki/xampp-call-to-undefined-function-mysql_connect()-solution)  
