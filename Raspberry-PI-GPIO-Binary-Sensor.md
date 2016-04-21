@@ -11,7 +11,7 @@ binary_sensor 1:                     #Random name
   bouncetime: 50                     #default, not required to add to code. Don't exactly understand it.    
   invert_logic: false                #default, not required. If you want to invert the result, change to 'true'.    
 ```
-Example use of Raspberry Binary sensor in code.  
+Example use of Raspberry Binary sensor in configuration.yaml code.  
 ```YAML  
 binary_sensor 1:                    #Previously explained.  
   platform: rpi_gpio  
