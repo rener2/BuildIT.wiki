@@ -8,25 +8,30 @@ This wiki contains guides and very useful links that were used to make this proj
 In addition, this wiki contains solutions for the most likely errors and problems that a developer faces when working with the project.   
   
 ## Documentation  
-You can start off by learning about the [logic diagrams](https://github.com/rener2/BuildIT/tree/master/Logic%20diagrams) of the workflow of the program before continuing to read the wiki for everything else (see here: .  
-[Accessing Pi as Super User from WinSCP](https://github.com/rener2/BuildIT/wiki/Accessing-Pi-as-Super-User-from-WinSCP)  
+You can start off by learning about the [logic diagrams](https://github.com/rener2/BuildIT/tree/master/Logic%20diagrams) of the workflow of the program before continuing to read the wiki for everything else.  
+### Controlling elements and sensors   
 [AM2302 (wired DHT22) with RaspberryPi](https://github.com/rener2/BuildIT/wiki/AM2302-(wired-DHT22)-with-RaspberryPi)  
 [Controlling fan with raspberry](https://github.com/rener2/BuildIT/wiki/Controlling-fan-with-raspberry)  
 [Controlling LED through Raspberry pi's pins](https://github.com/rener2/BuildIT/wiki/Controlling-LED-through-Raspberry-pi's-pins)  
 [Controlling stepper motor with python script](https://github.com/rener2/BuildIT/wiki/Controlling-stepper-motor-with-python-script)  
-[Difference between trigger and condition](https://github.com/rener2/BuildIT/wiki/Difference-between-trigger-and-condition)  
+[Light resistor sensor](https://github.com/rener2/BuildIT/wiki/Light-dependent-resistor-sensor)  
+[Getting readings from PIR with home-assistant](https://github.com/rener2/BuildIT/wiki/Raspberry-PI-GPIO-Binary-Sensor)  
+[Reading PIR value with python script](https://github.com/rener2/BuildIT/wiki/Reading-PIR-value-with-python-script)  
+  
+### Home-assistant  
+[Starting home assistant](https://github.com/rener2/BuildIT/wiki/Starting-home-assistant) 
+[Difference between trigger and condition](https://github.com/rener2/BuildIT/wiki/Difference-between-trigger-and-condition)   
 [frontend.html location](https://github.com/rener2/BuildIT/wiki/frontend.html-location)  
 [Homeassistant configuration(.yaml) location](https://github.com/rener2/BuildIT/wiki/Homeassistant-configuration-location)  
 [Homeassistant source location](https://github.com/rener2/BuildIT/wiki/Homeassistant-source-location)  
-[Light resistor sensor](https://github.com/rener2/BuildIT/wiki/Light-dependent-resistor-sensor)  
-["could not open file /dev/i2c-0 or /dev/i2c/0"](https://github.com/rener2/BuildIT/wiki/Light-dependent-resistor-sensor)  
+### Raspberry pi  
+[Accessing Pi as Super User from WinSCP](https://github.com/rener2/BuildIT/wiki/Accessing-Pi-as-Super-User-from-WinSCP) 
 [Mysql and php to raspberry](https://github.com/rener2/BuildIT/wiki/Mysql-and-php-to-raspberry)  
-[https://github.com/rener2/BuildIT/wiki/Raspberry-PI-GPIO-Binary-Sensor](https://github.com/rener2/BuildIT/wiki/Raspberry-PI-GPIO-Binary-Sensor)  
 [Reading from root .homeassistant folder with PHP](https://github.com/rener2/BuildIT/wiki/Reading-from--root-.homeassistant-folder-with-PHP)  
-[Reading PIR value with python script](https://github.com/rener2/BuildIT/wiki/Reading-PIR-value-with-python-script)  
-[Starting home assistant](https://github.com/rener2/BuildIT/wiki/Starting-home-assistant)  
+
 
 
 ## Troubleshooting  
 ["No such file or directory"](https://github.com/rener2/BuildIT/wiki/%22No-such-file-or-directory%22)  
 [xampp call to undefined function mysql_connect() solution](https://github.com/rener2/BuildIT/wiki/xampp-call-to-undefined-function-mysql_connect()-solution)  
+["could not open file /dev/i2c-0 or /dev/i2c/0"](https://github.com/rener2/BuildIT/wiki/Light-dependent-resistor-sensor)  
