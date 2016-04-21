@@ -1,3 +1,5 @@
+## Important! This was our initial solution, but we changed it because home-assistant already has an integrated solution for this, see [Raspberry PI GPIO Binary Sensor](https://home-assistant.io/components/binary_sensor.rpi_gpio/) (implemented in our configuration.yaml file)
+
 Example code:  
 """  
 Example code uses pin number 4.  
