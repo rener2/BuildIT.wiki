@@ -35,5 +35,5 @@ You can start off by learning about the [logic diagrams](https://github.com/rene
 ["could not open file /dev/i2c-0 or /dev/i2c/0"](https://github.com/rener2/BuildIT/wiki/Light-dependent-resistor-sensor) 
   
 ## Suggestions for future development  
-Definetly take a look at [suggestions for future development](https://github.com/rener2/BuildIT/wiki/Suggestions-for-future-development)
+Definitely take a look at [suggestions for future development](https://github.com/rener2/BuildIT/wiki/Suggestions-for-future-development)
  
