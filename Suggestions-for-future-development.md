@@ -4,4 +4,6 @@
   
 3)The RFID and temperature automation doesn't work. Watch the triggers in the buildit.sql database and try to figure out why doesn't it work. When you figure out why, you need to change existing database on the raspberry (or update trigger table).  
   
-4)We noticed a bug where home assistant suddenly stops working. We suspect that it is caused by another home-assistant instance starting before closing the old one.
+4)We noticed a bug where home assistant suddenly stops working. We suspect that it is caused by another home-assistant instance starting before closing the old one.  
+  
+5)Move the project from /root/.homeassistant/ to home/.homeassistant/ so you can write configuration.yaml straight from the PHP file without using python script for that(we had some superuser permission issues)
