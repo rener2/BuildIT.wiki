@@ -22,7 +22,7 @@ You can start off by learning about the [logic diagrams](https://github.com/rene
 [Prices of the components](https://drive.google.com/open?id=1XMlVD2X9gtD8igqb-xLwiSoYy7ZVc_uSk15ZG9G7nBc)
   
 ### Home-assistant  
-[Starting home assistant](https://github.com/rener2/BuildIT/wiki/Starting-home-assistant) 
+[Starting home assistant](https://github.com/rener2/BuildIT/wiki/Starting-home-assistant)   
 [Difference between trigger and condition](https://github.com/rener2/BuildIT/wiki/Difference-between-trigger-and-condition)   
 [frontend.html location](https://github.com/rener2/BuildIT/wiki/frontend.html-location)  
 [Homeassistant configuration(.yaml) location](https://github.com/rener2/BuildIT/wiki/Homeassistant-configuration-location)  
