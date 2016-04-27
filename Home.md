@@ -24,7 +24,7 @@ You can start off by learning about the [logic diagrams](https://github.com/rene
 ### Home-assistant  
 [Starting home assistant](https://github.com/rener2/BuildIT/wiki/Starting-home-assistant)   
 [Difference between trigger and condition](https://github.com/rener2/BuildIT/wiki/Difference-between-trigger-and-condition)   
-[frontend.html location](https://github.com/rener2/BuildIT/wiki/frontend.html-location)  
+[Homepage (frontend.html) location](https://github.com/rener2/BuildIT/wiki/frontend.html-location)  
 [Homeassistant configuration(.yaml) location](https://github.com/rener2/BuildIT/wiki/Homeassistant-configuration-location)  
 [Homeassistant source location](https://github.com/rener2/BuildIT/wiki/Homeassistant-source-location)  
 ### Raspberry pi  
