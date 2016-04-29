@@ -5,7 +5,11 @@ You have to change the hyperlink to the configuration page seperately on every h
 
 This wiki contains guides and very useful links that were used to make this project a reality.  
 
-In addition, this wiki contains solutions for the most likely errors and problems that a developer faces when working with the project.   
+In addition, this wiki contains solutions for the most likely errors and problems that a developer faces when working with the project.    
+### Images  
+![alt tag](https://raw.githubusercontent.com/rener2/BuildIT/master/images/front-end.png)  
+![alt tag](https://raw.githubusercontent.com/rener2/BuildIT/master/images/Configuration_page.png) 
+![alt tag](https://raw.githubusercontent.com/rener2/BuildIT/master/images/House.jpg)  
   
 ## Documentation  
 ### Logic diagrams  
@@ -45,8 +49,4 @@ In addition, this wiki contains solutions for the most likely errors and problem
 Definitely take a look at [suggestions for future development](https://github.com/rener2/BuildIT/wiki/Suggestions-for-future-development)
   
   
-### Images  
-![alt tag](https://raw.githubusercontent.com/rener2/BuildIT/master/images/front-end.png)  
-![alt tag](https://raw.githubusercontent.com/rener2/BuildIT/master/images/Configuration_page.png) 
-![alt tag](https://raw.githubusercontent.com/rener2/BuildIT/master/images/House.jpg)
  
