@@ -106,7 +106,7 @@ NOTE - php page is under raspberry apache and configuration(.html) location is d
 [Reading from root .homeassistant folder with PHP](https://github.com/rener2/BuildIT/wiki/Reading-from--root-.homeassistant-folder-with-PHP)  
   
 ## Troubleshooting  
-[No such file or directory](https://github.com/rener2/BuildIT/wiki/%22No-such-file-or-directory%22)  
+[test](https://github.com/rener2/BuildIT/wiki/%22No-such-file-or-directory%22)  
 [xampp call to undefined function mysql_connect() solution](https://github.com/rener2/BuildIT/wiki/xampp-call-to-undefined-function-mysql_connect()-solution)  
 ["could not open file /dev/i2c-0 or /dev/i2c/0"](https://github.com/rener2/BuildIT/wiki/Light-dependent-resistor-sensor) 
   
