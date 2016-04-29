@@ -43,4 +43,10 @@ In addition, this wiki contains solutions for the most likely errors and problem
   
 ## Suggestions for future development  
 Definitely take a look at [suggestions for future development](https://github.com/rener2/BuildIT/wiki/Suggestions-for-future-development)
+  
+  
+### Images  
+![alt tag](https://raw.githubusercontent.com/rener2/BuildIT/master/images/front-end.png)  
+![alt tag](https://raw.githubusercontent.com/rener2/BuildIT/master/images/Configuration_page.png) 
+![alt tag](https://raw.githubusercontent.com/rener2/BuildIT/master/images/House.jpg)
  
