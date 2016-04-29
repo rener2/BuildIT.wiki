@@ -74,6 +74,8 @@ In addition, this wiki contains solutions for the most likely errors and problem
 │               WHEEL
 │               
 ├───startup.sh
+  
+NOTE - php page is under raspberry apache and configuration(.html) location is documented here.
 ```  
 ### Logic diagrams  
 [Command sensors](https://raw.githubusercontent.com/rener2/BuildIT/master/Logic%20diagrams/Command_sensor%20logic.png) - diagram that shows how home-assistant gets data from custom sensors (command_line functions or programs ran by command_line)(used for PIRs, DHT22)   
