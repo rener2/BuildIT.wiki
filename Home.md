@@ -8,7 +8,6 @@ This wiki contains guides and very useful links that were used to make this proj
 In addition, this wiki contains solutions for the most likely errors and problems that a developer faces when working with the project.   
   
 ## Documentation  
-You can start off by learning about the [logic diagrams](https://github.com/rener2/BuildIT/tree/master/Logic%20diagrams) of the workflow of the program before continuing to read the wiki for everything else. 
 ### Logic diagrams  
 [Command sensors](https://raw.githubusercontent.com/rener2/BuildIT/master/Logic%20diagrams/Command_sensor%20logic.png) - diagram that shows how home-assistant gets data from custom sensors (command_line functions or programs ran by command_line)(used for PIRs, DHT22)   
 [RFID](https://raw.githubusercontent.com/rener2/BuildIT/master/Logic%20diagrams/RFID%20logic.png) - diagram that explains how the RFID input gets read into the home-assistant interface.  
