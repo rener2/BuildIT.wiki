@@ -10,6 +10,71 @@ In addition, this wiki contains solutions for the most likely errors and problem
 ![alt tag](https://raw.githubusercontent.com/rener2/BuildIT/master/images/front-end.png)  
 ![alt tag](https://raw.githubusercontent.com/rener2/BuildIT/master/images/Configuration_page.png) 
 ![alt tag](https://raw.githubusercontent.com/rener2/BuildIT/master/images/House.jpg)  
+
+### Folder hierarchy 
+```YAML 
+/root   
+├───.home-assistant
+│   │   .HA_VERSION
+│   │   Adafruit_ADS1x15.py
+│   │   Adafruit_ADS1x15.pyc
+│   │   Adafruit_I2C.py
+│   │   Adafruit_I2C.pyc
+│   │   configuration.yaml
+│   │   devices.py
+│   │   fan_off.py
+│   │   fan_on.py
+│   │   home-assistant.db
+│   │   humidity_sensor.py
+│   │   katse.py
+│   │   led_bedroom_off.py
+│   │   led_bedroom_on.py
+│   │   led_corner_off.py
+│   │   led_corner_on.py
+│   │   led_kitchen_off.py
+│   │   led_kitchen_on.py
+│   │   led_outside_off.py
+│   │   led_outside_on.py
+│   │   light_sensor.py
+│   │   peltier_off.py
+│   │   peltier_on.py
+│   │   rewriteConfiguration.py
+│   │   RFID_sensor.py
+│   │   Simple_reader.py
+│   │   stepper_door_close.py
+│   │   stepper_door_open.py
+│   │   stepper_window_close.py
+│   │   stepper_window_open.py
+│   │   tag.txt
+│   │   temperature_sensor.py
+│   │
+│   ├───custom_components
+│   │   └───sensor
+│   │       │   command_sensor_custom.py
+│   │       │   Readme.txt
+│   │       │   
+│   │       └───__pycache__
+│   │               command_sensor_custom.cpython-34.pyc
+│   │               
+│   └───lib
+│       ├───RPi
+│       │   │   GPIO.cpython-34m.so
+│       │   │   __init__.py
+│       │   │   
+│       │   └───__pycache__
+│       │           __init__.cpython-34.pyc
+│       │           
+│       └───RPi.GPIO-0.6.1.dist-info
+│               DESCRIPTION.rst
+│               INSTALLER
+│               METADATA
+│               metadata.json
+│               RECORD
+│               top_level.txt
+│               WHEEL
+│               
+├───startup.sh
+```  
   
 ## Documentation  
 ### Logic diagrams  
