@@ -11,8 +11,9 @@
 6. PIR – Passive infrared sensor(movement detector)  
 7. Big Easy Driver – controls stepper motor  
 8. ADC moodule – Converts analog signal from light sensor into digital signal  
+  
 ![House from the top](http://i.imgur.com/jx4PHRq.jpg)  
-
+  
 9. Led  
 10. Light sensor  
 11. RFID - Radio Frequency Identification  
