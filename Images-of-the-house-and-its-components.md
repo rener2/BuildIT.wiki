@@ -1,6 +1,6 @@
 ![House from below](http://i.imgur.com/k40yXFd.jpg)  
 
-1. Toiteplokk – Converts 220-volt signal into:
+1. Toiteplokk – Converts 220-volt signal into:  
 1.1 3,3-volt signal  
 1.2 5,5-volt signal  
 1.3 12-volt signal  
