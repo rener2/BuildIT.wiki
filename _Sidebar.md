@@ -1,1 +1,1 @@
-test
+Physical layout of the house.
