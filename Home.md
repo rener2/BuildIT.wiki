@@ -95,7 +95,7 @@ NOTE - php page is under raspberry apache and configuration(.html) location is d
 ### Hardware
 [Wiring of the houses](https://drive.google.com/open?id=0B0zKg-MYr1U9Uzhpa05IbFVKZzQ)  
 [Prices of the components](https://drive.google.com/open?id=1XMlVD2X9gtD8igqb-xLwiSoYy7ZVc_uSk15ZG9G7nBc)  
-[Images of the house and its components](https://github.com/rener2/BuildIT.wiki.git)  
+[Images of the house and its components](https://github.com/rener2/BuildIT/wiki/Images-of-the-house-and-its-components)  
 
 ### Home-assistant  
 [Starting home assistant](https://github.com/rener2/BuildIT/wiki/Starting-home-assistant)   
