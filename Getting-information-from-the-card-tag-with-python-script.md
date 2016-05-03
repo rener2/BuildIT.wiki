@@ -1,6 +1,7 @@
+#### Getting information from the USB port with python script
+
 We connect the reader to the Pi and see which USB port it is sending its data to. In the
 case of the Raspberry it is /dev/ttyACM0 in the Raspbian operating system. 
-
 To get the information from the USB port, a new Python script needs to be created. Firstly,
 the serial library needs to be downloaded and installed via the terminal for using the serial
 interface on the Raspberry.
@@ -34,7 +35,32 @@ tag ID is returned, as shown below:
     except Exception as e:
         return 0  
 
+#### Getting information from the card/tag with python script
 
+To get the information from the card/tag we need to create a new Python script called katse.py.  Script katse.py writes the data to the tag.txt fail when the card/tag is swiped over the RFID reader. The card/tag data stays in the tag.txt fail 10 seconds before the data will be erased from the fail.  
+**Important!** We need to import _Simple_reader_ and _time_.
+
+    import Simple_reader as rdr
+    import time
+
+
+    def authentication():
+  
+	choice=0
+
+	while True:
+		choice=rdr.tagRead()
+		f=open("tag.txt", "w")
+		f.write(choice)
+		f.close()
+                time.sleep(10)
+		f=open("tag.txt", "w")
+		f.close()                
+		authentication()
+
+    if __name__ == "__main__":
+
+	authentication()
 
 
 
