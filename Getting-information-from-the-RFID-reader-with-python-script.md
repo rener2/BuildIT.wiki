@@ -1,1 +1,0 @@
-To get the information from the RFID reader we need to create a new Python script called katse.py. 
