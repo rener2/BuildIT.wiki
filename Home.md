@@ -90,7 +90,8 @@ NOTE - php page is under raspberry apache and configuration(.html) location is d
 [Light resistor sensor](https://github.com/rener2/BuildIT/wiki/Light-dependent-resistor-sensor)  
 [Getting readings from PIR with home-assistant](https://github.com/rener2/BuildIT/wiki/Raspberry-PI-GPIO-Binary-Sensor)  
 [Reading PIR value with python script](https://github.com/rener2/BuildIT/wiki/Reading-PIR-value-with-python-script)  
-[RFID reader](https://github.com/rener2/BuildIT/wiki/RFID-reader)  
+[RFID reader](https://github.com/rener2/BuildIT/wiki/RFID-reader)
+[Getting information from the card or tag with python script](https://github.com/rener2/BuildIT/wiki/Getting-information-from-the-card-or-tag-with-python-script) 
    
 ### Hardware
 [Wiring of the houses](https://drive.google.com/open?id=0B0zKg-MYr1U9Uzhpa05IbFVKZzQ)  
