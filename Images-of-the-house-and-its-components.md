@@ -1,5 +1,5 @@
 ### Below
-![House from below](http://i.imgur.com/k40yXFd.jpg) 
+![House from below](BuildIT/images/Smarthouse.jpg) 
 ### Above 
 ![House from the top](http://i.imgur.com/jx4PHRq.jpg)  
 
