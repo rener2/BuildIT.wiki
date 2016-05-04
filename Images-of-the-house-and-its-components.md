@@ -1,7 +1,7 @@
 ### Below
-![House from below](BuildIT/images/Smarthouse.jpg) 
+![House from below](https://github.com/rener2/BuildIT/blob/master/images/Smarthouse.jpg?raw=true) 
 ### Above 
-![House from the top](http://i.imgur.com/jx4PHRq.jpg)  
+![House from the top](https://github.com/rener2/BuildIT/blob/master/images/upper.jpg?raw=true)  
 
 1. Toiteplokk – Converts 220-volt signal into:  
 1.1 3,3-volt signal  
