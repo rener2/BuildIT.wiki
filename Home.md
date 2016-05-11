@@ -110,8 +110,9 @@ NOTE - php page is under raspberry apache and configuration(.html) location is d
 [Mysql and php to raspberry](https://github.com/rener2/BuildIT/wiki/Mysql-and-php-to-raspberry)    
 [Reading from root .homeassistant folder with PHP](https://github.com/rener2/BuildIT/wiki/Reading-from--root-.homeassistant-folder-with-PHP)  
 ### Passwords  
-Raspberry pi -   
-SQL -  
+Raspberry pi - user: pi ; password: raspberry  
+SQL - server: localhost; user: root ; password: raspberry  
+homeassistant - we disabled password on homeassistant, but if homeassistant asks for password, it is "buildit"  
  
   
 ## Troubleshooting  
