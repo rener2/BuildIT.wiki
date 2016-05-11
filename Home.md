@@ -106,9 +106,13 @@ NOTE - php page is under raspberry apache and configuration(.html) location is d
 [Homeassistant configuration(.yaml) location](https://github.com/rener2/BuildIT/wiki/Homeassistant-configuration-location)  
 [Homeassistant source location](https://github.com/rener2/BuildIT/wiki/Homeassistant-source-location)  
 ### Raspberry pi  
-[Accessing Pi as Super User from WinSCP](https://github.com/rener2/BuildIT/wiki/Accessing-Pi-as-Super-User-from-WinSCP) 
-[Mysql and php to raspberry](https://github.com/rener2/BuildIT/wiki/Mysql-and-php-to-raspberry)  
+[Accessing Pi as Super User from WinSCP](https://github.com/rener2/BuildIT/wiki/Accessing-Pi-as-Super-User-from-WinSCP)  
+[Mysql and php to raspberry](https://github.com/rener2/BuildIT/wiki/Mysql-and-php-to-raspberry)    
 [Reading from root .homeassistant folder with PHP](https://github.com/rener2/BuildIT/wiki/Reading-from--root-.homeassistant-folder-with-PHP)  
+### Passwords  
+Raspberry pi -   
+SQL -  
+ 
   
 ## Troubleshooting  
 [No such file or directory](https://github.com/rener2/BuildIT/wiki/%22No-such-file-or-directory%22)  
@@ -117,6 +121,7 @@ NOTE - php page is under raspberry apache and configuration(.html) location is d
   
 ## Suggestions for future development  
 Definitely take a look at [suggestions for future development](https://github.com/rener2/BuildIT/wiki/Suggestions-for-future-development)
+
   
   
  
