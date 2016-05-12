@@ -94,10 +94,10 @@ NOTE - php page is under raspberry apache and configuration(.html) location is d
 [Getting information from the card or tag with python script](https://github.com/rener2/BuildIT/wiki/Getting-information-from-the-card-or-tag-with-python-script) 
    
 ### Hardware
-[Wiring of the houses ](https://github.com/rener2/BuildIT/raw/master/Documents/Legomajapdf.pdf) -->
-[EAGLE Schematic file](https://raw.githubusercontent.com/rener2/BuildIT/master/Documents/HouseSchematic.sch)  
-[Raspberry connections](https://raw.githubusercontent.com/rener2/BuildIT/4f5acaac049454f76c0a364ca15d2cf5dd787053/Documents/Pinout.pdf) --> [Excel](https://docs.google.com/spreadsheets/d/1XMlVD2X9gtD8igqb-xLwiSoYy7ZVc_uSk15ZG9G7nBc/edit?usp=sharing)     
-[Prices of the components](https://raw.githubusercontent.com/rener2/BuildIT/4f5acaac049454f76c0a364ca15d2cf5dd787053/Documents/Hardware%20list%20-%20Sheet1.pdf) --> [Excel](https://docs.google.com/spreadsheets/d/1luzGrOQeDsllEjuYrNJdDfUsiMUirWDjQzs5GW3Xg_4/edit?usp=sharing)  
+[Wiring of the houses(pdf) ](https://github.com/rener2/BuildIT/raw/master/Documents/Legomajapdf.pdf) -->
+[EAGLE Schematic file(pdf)](https://raw.githubusercontent.com/rener2/BuildIT/master/Documents/HouseSchematic.sch)  
+[Raspberry connections(pdf)](https://raw.githubusercontent.com/rener2/BuildIT/4f5acaac049454f76c0a364ca15d2cf5dd787053/Documents/Pinout.pdf) --> [Excel](https://docs.google.com/spreadsheets/d/1XMlVD2X9gtD8igqb-xLwiSoYy7ZVc_uSk15ZG9G7nBc/edit?usp=sharing)     
+[Prices of the components(pdf)](https://raw.githubusercontent.com/rener2/BuildIT/4f5acaac049454f76c0a364ca15d2cf5dd787053/Documents/Hardware%20list%20-%20Sheet1.pdf) --> [Excel](https://docs.google.com/spreadsheets/d/1luzGrOQeDsllEjuYrNJdDfUsiMUirWDjQzs5GW3Xg_4/edit?usp=sharing)  
 [Images of the house and its components](https://github.com/rener2/BuildIT/wiki/Images-of-the-house-and-its-components)  
 
 ### Home-assistant  
