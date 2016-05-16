@@ -110,6 +110,8 @@ NOTE - php page is under raspberry apache and configuration(.html) location is d
 [Accessing Pi as Super User from WinSCP](https://github.com/rener2/BuildIT/wiki/Accessing-Pi-as-Super-User-from-WinSCP)  
 [Mysql and php to raspberry](https://github.com/rener2/BuildIT/wiki/Mysql-and-php-to-raspberry)    
 [Reading from root .homeassistant folder with PHP](https://github.com/rener2/BuildIT/wiki/Reading-from--root-.homeassistant-folder-with-PHP)  
+### Database  
+[Database](https://github.com/rener2/BuildIT/wiki/Database) - here you can find the design of the database.  
 ### Passwords  
 **Raspberry pi -** user: pi ; password: raspberry  
 **SQL -** server: localhost; user: root ; password: raspberry  
